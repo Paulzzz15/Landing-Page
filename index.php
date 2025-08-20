@@ -1,5 +1,4 @@
 <?php
-// You can change these values to make the page dynamic
 $name = "John Paul";
 $title = "Landing Page";
 $image = "catt.jpg";
